@@ -20,6 +20,7 @@
 * [https://yan11197.github.io/Tab-Creator/](https://yan11197.github.io/Tab-Creator/)  
 * [MoonWalker440 \- Music Megathread](https://github.com/MoonWalker440/Music-Megathread?tab=readme-ov-file) (L)  
 * [DAB Music Player](https://dab.yeet.su/) 
+* [wora | audiophile music player](https://github.com/playwora/wora)
 
 ## Graphics & Creativity
 
