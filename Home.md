@@ -19,8 +19,12 @@
 * [https://lsp-plug.in/](https://lsp-plug.in/) (T)  
 * [https://yan11197.github.io/Tab-Creator/](https://yan11197.github.io/Tab-Creator/)  
 * [MoonWalker440 \- Music Megathread](https://github.com/MoonWalker440/Music-Megathread?tab=readme-ov-file) (L)  
-* [DAB Music Player](https://dab.yeet.su/) 
+* [DAB Music Player](https://dab.yeet.su/), [2](https://dabmusic.xyz/) - Music Downloading/Streaming
+* [SQUID.WTF](https://squid.wtf/)  - Music Downloading/Streaming
 * [wora | audiophile music player](https://github.com/playwora/wora)
+* [Gridsound DAW](https://daw.gridsound.com/)  
+* [ChordMini](https://www.chordmini.me/) 
+* [Linux DAW (VSTs)](https://linuxdaw.org/)
 
 ## Graphics & Creativity
 
@@ -67,6 +71,7 @@
 * [tudorw \- Ai Mega List](https://github.com/tudorw/Ai_MegaList) (L)  
 * [Mega list of face related datasets](https://github.com/ofirkris/Faces-datasets) (L)  
 * [OSINT Framework](https://osintframework.com/) (L)
+* [Realtime Colors](https://www.realtimecolors.com/)
 
 ## Education
 
@@ -127,3 +132,4 @@
 * [A curated list of awesome Steam Deck software, resources and more.](https://github.com/airscripts/awesome-steam-deck#readme) (L)  
 * [Windy: Wind map & weather forecast](https://www.windy.com/?-33.494,143.210,5)  
 * [zerodeaths434 \- MegaList (media hub)](https://github.com/zerodeaths434/MegaList) 
+* [EmojiDB](https://emojidb.org/)
